@@ -1,0 +1,10 @@
+786d2c9225a72e5376f36bc7a47a0bfa *DESCRIPTION
+6f7cbfce7e5f06ea50bd25c6ff0672a1 *LICENSE
+bfd2bc7b78443e844b3f95b2f8c6542e *NAMESPACE
+5632785c0fac2aaf4393449307348480 *R/align.R
+404e7f7cef0927cdcf90bcee0ccf9738 *R/blastr.R
+4556ecb777cc8c2fb67bebe3ae9bc6a1 *R/build_tree.R
+55941ac8819641ca834c0b3a8949b4af *R/zzz.R
+9df5f8ad58dc2e07ff0115740f8d2889 *man/align_sequences.Rd
+792685cae9bf770570a93c79c59b6bb6 *man/build_nj_tree.Rd
+731328770b2fd4c2fe8830e680b2b017 *man/fetch_metadata.Rd
